@@ -48,6 +48,13 @@ export const Footer: React.FC<FooterProps> = ({ t }) => {
 
   return (
     <footer className="bg-[#0A2E2B] text-[#FDFBF7]/80 border-t border-[#C5A880]/30 py-8 text-center text-xs space-y-2 relative z-30 font-sans">
+      <div className="flex justify-center mb-3">
+        <img 
+          src="images/logo.png" 
+          alt="OH¡ MY TRIP Logo" 
+          className="h-14 w-auto object-contain brightness-0 invert opacity-80" 
+        />
+      </div>
       <p className="tracking-wide">
         &copy; 2026 <span className="text-[#C5A880] font-bold tracking-widest">OH¡ MY TRIP</span>. {t('footer_rights')}
       </p>

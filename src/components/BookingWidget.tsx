@@ -116,7 +116,7 @@ export const BookingWidget: React.FC<BookingWidgetProps> = ({
         `*${t('wa_footer')}* 🐠☀️`;
 
       const encodedMessage = encodeURIComponent(whatsappMessage);
-      const whatsappUrl = `https://wa.me/529841234567?text=${encodedMessage}`;
+      const whatsappUrl = `https://wa.me/529843336000?text=${encodedMessage}`;
 
       // Open WhatsApp chat in a new tab
       window.open(whatsappUrl, '_blank');

@@ -242,7 +242,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ t }) => {
             </p>
 
             <a 
-              href="https://wa.me/529841234567?text=Hola%20Danna!%20Me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20coordinar%20mi%20viaje%20a%20la%20Riviera%20Maya.%20%F0%9F%8C%B4"
+              href="https://wa.me/529843336000?text=Hola%20Danna!%20Me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20coordinar%20mi%20viaje%20a%20la%20Riviera%20Maya.%20%F0%9F%8C%B4"
               target="_blank" 
               rel="noopener noreferrer"
               className="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-sans uppercase text-xs tracking-widest font-semibold py-4 rounded-xl transition-all duration-300 flex items-center justify-center gap-2 shadow-sm cursor-pointer hover:scale-[1.02] hover-gold-glow"
@@ -255,6 +255,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ t }) => {
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#AC8A60]" />
                 <span className="font-mono text-[11px] text-[#0A2E2B]">contacto@ohmytrip.mx</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-[#AC8A60]" />
+                <span className="font-mono text-[11px] text-[#0A2E2B]">+52 984 333 6000</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <MapPin className="w-4 h-4 text-[#AC8A60]" />

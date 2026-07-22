@@ -169,7 +169,7 @@ export const SupportChat: React.FC<SupportChatProps> = ({ isOpen, onClose, t, la
           {t('chat_banner_question')}
         </span>
         <a 
-          href="https://wa.me/529841234567?text=Hola%20Danna!%20Estoy%20chateando%20con%20Ohmie%20y%20me%20gustar%C3%ADa%20que%20me%20ayudes%20personalmente.%20%F0%9F%8C%B4"
+          href="https://wa.me/529843336000?text=Hola%20Danna!%20Estoy%20chateando%20con%20Ohmie%20y%20me%20gustar%C3%ADa%20que%20me%20ayudes%20personalmente.%20%F0%9F%8C%B4"
           target="_blank" 
           rel="noopener noreferrer"
           className="bg-[#25D366] hover:bg-[#20ba5a] text-white px-2.5 py-1 rounded font-bold tracking-widest uppercase transition-all flex items-center gap-1 shadow-sm shrink-0 hover:scale-105"

@@ -40,8 +40,12 @@ export const Header: React.FC<HeaderProps> = ({
         : 'h-20 bg-[#FDFBF7]/90 border-[#E5DFD5]'
     }`}>
       <div className="w-11/12 max-w-7xl mx-auto flex justify-between items-center">
-        <a href="#" className="font-sans text-2xl font-bold tracking-widest text-[#0A2E2B] no-underline hover:opacity-90 transition-opacity shrink-0">
-          <span className="text-[#C5A880] italic font-light mr-1">OH¡</span> MY TRIP
+        <a href="#" className="flex items-center shrink-0">
+          <img 
+            src="images/logo.png" 
+            alt="OH¡ MY TRIP" 
+            className={`transition-all duration-300 ${scrolled ? 'h-10' : 'h-14'} w-auto object-contain`} 
+          />
         </a>
         
         {/* Desktop Navigation Link row */}

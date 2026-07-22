@@ -40,7 +40,7 @@ export const Hero: React.FC<HeroProps> = ({ t }) => {
               <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
             <a 
-              href="https://wa.me/529841234567?text=Hola%20Danna!%20Vi%20tu%20sitio%20web%20y%20me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20planear%20mi%20viaje.%20%F0%9F%8C%B4"
+              href="https://wa.me/529843336000?text=Hola%20Danna!%20Vi%20tu%20sitio%20web%20y%20me%20gustar%C3%ADa%20que%20me%20ayudes%20a%20planear%20mi%20viaje.%20%F0%9F%8C%B4"
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center gap-3.5 bg-white border border-[#C5A880]/30 hover:border-[#C5A880]/70 p-2 px-4 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 group cursor-pointer hover:scale-[1.02] h-14 animate-float hover-gold-glow"

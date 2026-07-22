@@ -82,9 +82,9 @@ export const CustomExperienceBuilder: React.FC<CustomExperienceBuilderProps> = (
       `----------------------------------\n` +
       `*Hola Concierge, armé este itinerario personalizado y me gustaría cotizarlo con los mejores precios. ¡Espero tu respuesta!* 🐠☀️`;
 
-    // Target phone number: +52 984 123 4567 (represented as 529841234567)
+    // Target phone number: +52 984 333 6000 (represented as 529843336000)
     const encodedMessage = encodeURIComponent(whatsappMessage);
-    const whatsappUrl = `https://wa.me/529841234567?text=${encodedMessage}`;
+    const whatsappUrl = `https://wa.me/529843336000?text=${encodedMessage}`;
 
     // Open WhatsApp in new tab
     window.open(whatsappUrl, '_blank');
