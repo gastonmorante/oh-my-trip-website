@@ -225,7 +225,7 @@ function App() {
       {/* Floating WhatsApp CTA Trigger (Bottom Right, above Chatbot) */}
       <div className="fixed bottom-24 right-6 z-40 animate-fade-in">
         <a 
-          href="https://wa.me/529841234567?text=Hola%20Concierge!%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20las%20excursiones%20premium.%20%F0%9F%8C%B4"
+          href="https://wa.me/529843336000?text=Hola%20Concierge!%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20las%20excursiones%20premium.%20%F0%9F%8C%B4"
           target="_blank"
           rel="noopener noreferrer"
           className="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:bg-[#20ba5a] transition-all duration-300 hover:scale-105 cursor-pointer relative group border border-[#FDFBF7]"
